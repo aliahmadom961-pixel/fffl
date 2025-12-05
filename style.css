@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+
+:root {
+    --primary-color: #033b4a;
+    --secondary--color: #20c997;
+    --gray: #4a4a4d;
+    --bg-primary: #ecf0f3; 
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'PoPPins', sans-serif;
+}
+
+h1, 
+h2 {
+    font-family: 'Saira', sans-serif;
+}
+
+ul {
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+/* Utility classes */
+.text-primary {
+    color: var(--secondary--color);
+}
+
+/* Header start */
+header {
+    background-color: var(--bg-primary);
+    height: 100vh;
+}
+
+header .navbar {
+    background-color: #fff;
+    border-bottom: 1px solid #ccc;
+    position: fixed;
+    width: 100%;
+    padding: 1.5rem 2rem;
+}
+
+header .navbar nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    }
+
+    #home #logo {
+        color: var(--primary-color);
+        font-size: 24px;
+        font-weight: 600;
+    }
+
+header .navbar nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+
+    header .navbar nav ul a{
+        margin: 0 15px;
+        color: var(--primary-color);
+        font-weight: 600;
+    }
+    
+    header .header-content{
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
+        align-items: center;
+        max-width: 1100px;
+        margin: auto;
+        padding: 5rem 2rem 0;
+        height: 100%;
+        background-color: red;
+    }
+
+    header .header-content img {
+        max-width: 1450px;
+    }
+
+    #home .header-content p span {
+        font-weight: 700;
+        font-size: 20px;
+    }
+
+    #home .header-content h1 {
+        font-size: 60px;
+        color: var(--primary-color);
+        text-shadow: 3px 3px 3px rgba(0, 0, 0, 0.2);
+        margin-top: 10px;
+    }
+
+#home .header-content .title {
+    font-size: 20px;
+    color: var(--primary-color);
+    margin: 10px 0;
+    font-weight: 500;
+}
+
+#home .header-content .social{
+    margin: 1rem 0 2rem;
+}
+
+#home .header-content .social a i {
+    font-size: 18px;
+    padding: 10px;
+    background-color: var(--gray);
+    color: #fff;
+    border-radius: 50%;
+}
+   /* Header End */
